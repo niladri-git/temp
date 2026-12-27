@@ -23,5 +23,10 @@
         "city": "Puri",
         "weather": "{\n  \"city\": \"Puri\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.7,\n  \"humidity\": 93,\n  \"weather_code\": 3\n}",
         "saved_at": "2026-12-27T17:02:17.546353+00:00"
+    },
+    {
+        "city": "Bengaluru",
+        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.8,\n  \"humidity\": 65,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-27T17:05:15.580673+00:00"
     }
 ]
