@@ -13,5 +13,10 @@
         "city": "Bengaluru",
         "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 21.0,\n  \"humidity\": 64,\n  \"weather_code\": 0\n}",
         "saved_at": "2026-12-27T16:55:01.414629+00:00"
+    },
+    {
+        "city": "Bengaluru",
+        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.8,\n  \"humidity\": 65,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-27T17:01:35.961841+00:00"
     }
 ]
