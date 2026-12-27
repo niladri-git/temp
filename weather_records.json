@@ -1,0 +1,17 @@
+[
+    {
+        "city": "Bengaluru",
+        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 21.2,\n  \"humidity\": 63,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-27T16:43:52.519284+00:00"
+    },
+    {
+        "city": "Bengaluru",
+        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 21.0,\n  \"humidity\": 64,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-27T16:48:48.791927+00:00"
+    },
+    {
+        "city": "Bengaluru",
+        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 21.0,\n  \"humidity\": 64,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-27T16:55:01.414629+00:00"
+    }
+]
