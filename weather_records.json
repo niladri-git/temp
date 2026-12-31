@@ -5,51 +5,6 @@
         "saved_at": "2026-12-27T17:01:35.961841+00:00"
     },
     {
-        "city": "Puri",
-        "weather": "{\n  \"city\": \"Puri\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.7,\n  \"humidity\": 93,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-27T17:02:17.546353+00:00"
-    },
-    {
-        "city": "Bengaluru",
-        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.8,\n  \"humidity\": 65,\n  \"weather_code\": 0\n}",
-        "saved_at": "2026-12-27T17:05:15.580673+00:00"
-    },
-    {
-        "city": "London",
-        "weather": "{\n  \"city\": \"London\",\n  \"country\": \"United Kingdom\",\n  \"temperature_celsius\": 10.2,\n  \"humidity\": 80,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-27T17:07:56.767273+00:00"
-    },
-    {
-        "city": "Bengaluru",
-        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.8,\n  \"humidity\": 65,\n  \"weather_code\": 0\n}",
-        "saved_at": "2026-12-27T17:13:01.922361+00:00"
-    },
-    {
-        "city": "Puri",
-        "weather": "{\n  \"city\": \"Puri\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 20.6,\n  \"humidity\": 93,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-27T17:17:40.132427+00:00"
-    },
-    {
-        "city": "Paris",
-        "weather": "{\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"temperature_celsius\": 5.9,\n  \"humidity\": 77,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-31T07:43:46.001409+00:00"
-    },
-    {
-        "city": "london",
-        "weather": "{\n  \"city\": \"London\",\n  \"country\": \"United Kingdom\",\n  \"temperature_celsius\": 4.8,\n  \"humidity\": 80,\n  \"weather_code\": 2\n}",
-        "saved_at": "2026-12-31T07:45:50.689627+00:00"
-    },
-    {
-        "city": "Bengaluru",
-        "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 29.0,\n  \"humidity\": 39,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-31T07:47:12.202228+00:00"
-    },
-    {
-        "city": "Paris",
-        "weather": "{\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"temperature_celsius\": 5.9,\n  \"humidity\": 78,\n  \"weather_code\": 3\n}",
-        "saved_at": "2026-12-31T07:47:59.626168+00:00"
-    },
-    {
         "city": "Bengaluru",
         "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 29.0,\n  \"humidity\": 39,\n  \"weather_code\": 3\n}",
         "saved_at": "2026-12-31T07:54:08.945311+00:00"
@@ -58,5 +13,10 @@
         "city": "Bengaluru",
         "weather": "{\n  \"city\": \"Bengaluru\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 29.2,\n  \"humidity\": 39,\n  \"weather_code\": 3\n}",
         "saved_at": "2026-12-31T08:01:33.869701+00:00"
+    },
+    {
+        "city": "Kolkata",
+        "weather": "{\n  \"city\": \"Kolkata\",\n  \"country\": \"India\",\n  \"temperature_celsius\": 25.3,\n  \"humidity\": 56,\n  \"weather_code\": 0\n}",
+        "saved_at": "2026-12-31T08:37:40.484389+00:00"
     }
 ]
