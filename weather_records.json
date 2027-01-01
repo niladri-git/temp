@@ -78,5 +78,21 @@
     "humidity": 64,
     "weather_code": 61,
     "saved_at": "2027-01-01T15:06:05.075032+00:00"
+  },
+  {
+    "city": "Bengaluru",
+    "country": "India",
+    "temperature_celsius": 22.9,
+    "humidity": 57,
+    "weather_code": 0,
+    "saved_at": "2027-01-01T15:09:12.456374+00:00"
+  },
+  {
+    "city": "Paris",
+    "country": "France",
+    "temperature_celsius": 9.7,
+    "humidity": 64,
+    "weather_code": 61,
+    "saved_at": "2027-01-01T15:09:18.491076+00:00"
   }
 ]
