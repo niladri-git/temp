@@ -22,5 +22,13 @@
     "humidity": 69,
     "weather_code": 61,
     "saved_at": "2027-01-01T14:16:14.763141+00:00"
+  },
+  {
+    "city": "Paris",
+    "country": "France",
+    "temperature_celsius": 9.9,
+    "humidity": 69,
+    "weather_code": 61,
+    "saved_at": "2027-01-01T14:20:41.261441+00:00"
   }
 ]
