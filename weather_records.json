@@ -2,17 +2,25 @@
   {
     "city": "Bengaluru",
     "country": "India",
-    "temperature_celsius": 24.5,
-    "humidity": 49,
-    "weather_code": 0,
-    "saved_at": "2027-01-01T13:33:08.901988+00:00"
+    "temperature_celsius": 28.0,
+    "humidity": 33,
+    "weather_code": 3,
+    "saved_at": "2027-01-01T09:29:07.611616+00:00"
   },
   {
-    "city": "Puri",
-    "country": "India",
-    "temperature_celsius": 22.9,
+    "city": "Paris",
+    "country": "France",
+    "temperature_celsius": 6.7,
     "humidity": 86,
-    "weather_code": 1,
-    "saved_at": "2027-01-01T13:34:06.584814+00:00"
+    "weather_code": 63,
+    "saved_at": "2027-01-01T09:31:20.251020+00:00"
+  },
+  {
+    "city": "Paris",
+    "country": "France",
+    "temperature_celsius": 9.9,
+    "humidity": 69,
+    "weather_code": 61,
+    "saved_at": "2027-01-01T14:16:14.763141+00:00"
   }
 ]
